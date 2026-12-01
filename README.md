@@ -1,2 +1,0 @@
-# RoboDog
-RoboDog
