@@ -37,6 +37,9 @@ The main program is **`RoboDog.py`**. All other Python files are individual hard
 
 - Keyboard
 - TV (used as the monitor for the Raspberry Pi)
+- HDMI cable
+- Ethernet Cable
+- VNC server (to connect from laptop to raspberry pi remotely)
 
 > **Note:** A Raspberry Pi 5 was used for a different project. This robot runs on the **Raspberry Pi 3 Model B**.
 
