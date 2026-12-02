@@ -13,7 +13,7 @@ The final robot program is **`BuckFinal.py`**. It adds **IR remote control** and
 | RoboDog showcase | [YouTube Short](https://youtube.com/shorts/jUHPRVybgXw?feature=share) |
 | Camera, range sensor and other component tests | [YouTube Short](https://youtube.com/shorts/4bJH1lzZak0?feature=share) |
 | Animation test on the OLED SSD1306 | [YouTube](https://youtu.be/mebkQjtY5DA?si=WcyRvZk_fiEBqQJS) |
-| BuckFinal RoboDog test with remote | [YouTube Short]([https://youtube.com/shorts/4bJH1lzZak0?feature=share](https://youtube.com/shorts/cfS1Syxj7SE?feature=share)) |
+| BuckFinal RoboDog test with remote | [YouTube Short](https://youtube.com/shorts/cfS1Syxj7SE?feature=share) |
 | Google Drive folder (all videos) | [Google Drive](https://drive.google.com/drive/folders/1XY7ihgBFY6VmEdAXgBFSOR2ReUOOfze9?usp=drive_link) |
  
 ---
